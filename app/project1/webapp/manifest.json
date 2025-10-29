@@ -1,0 +1,164 @@
+{
+  "_version": "1.76.0",
+  "sap.app": {
+    "id": "project1",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:lrop",
+      "version": "1.19.3",
+      "toolsId": "2ba7826c-2edd-4b56-ac4e-a84b2df904c4"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/service/ales_orders_cap_0082/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "odataVersion": "4.0"
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.141.3",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {},
+        "sap.fe.templates": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "project1.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {
+          "operationMode": "Server",
+          "autoExpandSelect": true,
+          "earlyRequests": true
+        }
+      },
+      "@i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "uri": "i18n/i18n.properties"
+      }
+    },
+    "resources": {
+      "css": []
+    },
+    "routing": {
+      "config": {},
+      "routes": [
+        {
+          "pattern": ":?query:",
+          "name": "SalesOrderHeader0082List",
+          "target": "SalesOrderHeader0082List"
+        },
+        {
+          "pattern": "SalesOrderHeader0082({key}):?query:",
+          "name": "SalesOrderHeader0082ObjectPage",
+          "target": "SalesOrderHeader0082ObjectPage"
+        },
+        {
+          "pattern": "SalesOrderHeader0082({key})/Items({key2}):?query:",
+          "name": "SalesOrderItem0082ObjectPage",
+          "target": "SalesOrderItem0082ObjectPage"
+        }
+      ],
+      "targets": {
+        "SalesOrderHeader0082List": {
+          "type": "Component",
+          "id": "SalesOrderHeader0082List",
+          "name": "sap.fe.templates.ListReport",
+          "options": {
+            "settings": {
+              "contextPath": "/SalesOrderHeader0082",
+              "variantManagement": "Page",
+              "navigation": {
+                "SalesOrderHeader0082": {
+                  "detail": {
+                    "route": "SalesOrderHeader0082ObjectPage"
+                  }
+                }
+              },
+              "controlConfiguration": {
+                "@com.sap.vocabularies.UI.v1.LineItem": {
+                  "tableSettings": {
+                    "type": "ResponsiveTable"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "SalesOrderHeader0082ObjectPage": {
+          "type": "Component",
+          "id": "SalesOrderHeader0082ObjectPage",
+          "name": "sap.fe.templates.ObjectPage",
+          "options": {
+            "settings": {
+              "editableHeaderContent": false,
+              "contextPath": "/SalesOrderHeader0082",
+              "navigation": {
+                "Items": {
+                  "detail": {
+                    "route": "SalesOrderItem0082ObjectPage"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "SalesOrderItem0082ObjectPage": {
+          "type": "Component",
+          "id": "SalesOrderItem0082ObjectPage",
+          "name": "sap.fe.templates.ObjectPage",
+          "options": {
+            "settings": {
+              "editableHeaderContent": false,
+              "contextPath": "/SalesOrderHeader0082/Items"
+            }
+          }
+        }
+      }
+    }
+  },
+  "sap.fiori": {
+    "registrationIds": [],
+    "archeType": "transactional"
+  }
+}

@@ -1,0 +1,1 @@
+using ales_orders_cap_0082Srv as service from '../../srv/service';

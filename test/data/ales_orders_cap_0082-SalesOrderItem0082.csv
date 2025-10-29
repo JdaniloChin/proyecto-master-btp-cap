@@ -1,0 +1,5 @@
+ID;salesOrderItem0082ID;HeaderID;Name;Description;ReleaseDate;DiscontinuedDate;Price;Height;Width;Depth;Quantity;UnitOfMeasure;salesOrderHeader0082_ID
+651a72aa-4562-4733-8288-284154277f53;SOI001;651a72aa-4562-4733-8288-284154277f53;Laptop;High-performance laptop for gaming.;2021-06-01;2022-06-01;999.99;1.50;15.60;10.00;2;pcs;651a72aa-4562-4733-8288-284154277f53
+37727d23-7551-4e9c-a96d-f5c987a63406;SOI002;651a72aa-4562-4733-8288-284154277f53;Wireless Mouse;Ergonomic wireless mouse.;2021-06-01;2022-06-01;49.99;2.00;5.00;3.00;3;pcs;651a72aa-4562-4733-8288-284154277f53
+c32d94ec-eeea-4658-9fdf-04bc33da4dca;SOI003;37727d23-7551-4e9c-a96d-f5c987a63406;Smartphone;Latest model smartphone with advanced features.;2021-06-15;2022-06-15;799.99;0.80;6.00;0.30;1;pcs;37727d23-7551-4e9c-a96d-f5c987a63406
+67770e81-1efb-4262-a597-f55bc3f6116e;SOI004;37727d23-7551-4e9c-a96d-f5c987a63406;Bluetooth Headphones;Noise-cancelling over-ear headphones.;2021-06-15;2022-06-15;199.99;0.50;7.00;0.20;2;pcs;37727d23-7551-4e9c-a96d-f5c987a63406

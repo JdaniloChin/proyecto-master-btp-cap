@@ -1,0 +1,7 @@
+{
+  "xsappname": "ales-orders-cap-0082",
+  "tenant-mode": "dedicated",
+  "description": "Security profile of called application",
+  "scopes": [],
+  "role-templates": []
+}

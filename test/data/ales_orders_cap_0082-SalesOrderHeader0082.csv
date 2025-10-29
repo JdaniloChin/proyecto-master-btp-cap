@@ -1,0 +1,3 @@
+ID;salesOrderHeader0082ID;Email;FirstName;LastName;Country;CreateOn;DeliveryDate;OrderStatus;ImageURL
+651a72aa-4562-4733-8288-284154277f53;SOH001;john.doe@example.com;John;Doe;USA;2021-06-27;2021-07-05;1;http://example.com/image1.jpg
+37727d23-7551-4e9c-a96d-f5c987a63406;SOH002;jane.smith@example.com;Jane;Smith;Canada;2021-06-27;2021-07-06;1;http://example.com/image2.jpg
